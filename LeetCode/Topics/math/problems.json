@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-30T19:31:15.324Z",
+  "updatedAt": "2026-12-09T14:02:06.718Z",
   "problems": [
     {
       "frontendId": "13",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0013-roman-to-integer/0013-roman-to-integer.py",
           "sha": "2acff774eeb56edb847dc9d8bd1bd5b3b0793510",
           "lastSyncedAt": "2026-11-30T19:31:15.324Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "326",
+      "title": "Power of Three",
+      "slug": "power-of-three",
+      "problemName": "0326-power-of-three",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/power-of-three/",
+      "folderPath": "LeetCode/0326-power-of-three/",
+      "readmePath": "LeetCode/0326-power-of-three/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0326-power-of-three.py",
+          "path": "LeetCode/0326-power-of-three/0326-power-of-three.py",
+          "sha": "23fbc3142880d2c0603fc72281cfb82eb42e2300",
+          "lastSyncedAt": "2026-12-09T14:02:06.718Z"
         }
       ]
     }
