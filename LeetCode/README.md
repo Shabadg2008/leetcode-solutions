@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 8 | 8 | 0 | 0 |
+| 9 | 9 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 2 days | 6 |
+| 1 days | 2 days | 7 |
 
 | Date | Problems |
 | --- | ---: |
@@ -21,21 +21,22 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-18 | 1 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 4 | 50% |
-| Hash Table | 3 | 38% |
-| String | 3 | 38% |
-| Math | 2 | 25% |
-| Binary Search | 1 | 13% |
-| Boyer–Moore String-Search Algorithm | 1 | 13% |
-| Bracket Sequences | 1 | 13% |
-| Knuth–Morris–Pratt Algorithm | 1 | 13% |
-| Prefix Sum | 1 | 13% |
-| Recursion | 1 | 13% |
+| Array | 4 | 44% |
+| Hash Table | 3 | 33% |
+| Math | 3 | 33% |
+| String | 3 | 33% |
+| Binary Search | 1 | 11% |
+| Boyer–Moore String-Search Algorithm | 1 | 11% |
+| Bracket Sequences | 1 | 11% |
+| Knuth–Morris–Pratt Algorithm | 1 | 11% |
+| Prefix Sum | 1 | 11% |
+| Recursion | 1 | 11% |
 
 ## Topics
 
@@ -47,7 +48,7 @@ Contains topicwise list of solved problems.
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Hash Table](Topics/hash-table/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Math](Topics/math/) | 2 |
+| [Math](Topics/math/) | 3 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
