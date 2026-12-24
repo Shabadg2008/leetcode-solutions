@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 9 | 9 | 0 | 0 |
+| 10 | 10 | 0 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 2 days | 7 |
+| 1 days | 2 days | 8 |
 
 | Date | Problems |
 | --- | ---: |
@@ -22,21 +22,22 @@ Contains topicwise list of solved problems.
 | 2026-12-13 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-21 | 1 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 4 | 44% |
-| Hash Table | 3 | 33% |
-| Math | 3 | 33% |
-| String | 3 | 33% |
-| Binary Search | 1 | 11% |
-| Boyer–Moore String-Search Algorithm | 1 | 11% |
-| Bracket Sequences | 1 | 11% |
-| Knuth–Morris–Pratt Algorithm | 1 | 11% |
-| Prefix Sum | 1 | 11% |
-| Recursion | 1 | 11% |
+| Array | 4 | 40% |
+| Math | 4 | 40% |
+| Hash Table | 3 | 30% |
+| String | 3 | 30% |
+| Binary Search | 1 | 10% |
+| Boyer–Moore String-Search Algorithm | 1 | 10% |
+| Bracket Sequences | 1 | 10% |
+| Dynamic Programming | 1 | 10% |
+| Knuth–Morris–Pratt Algorithm | 1 | 10% |
+| Memoization | 1 | 10% |
 
 ## Topics
 
@@ -46,9 +47,11 @@ Contains topicwise list of solved problems.
 | [Binary Search](Topics/binary-search/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Hash Table](Topics/hash-table/) | 3 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Math](Topics/math/) | 3 |
+| [Math](Topics/math/) | 4 |
+| [Memoization](Topics/memoization/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Recursion](Topics/recursion/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
